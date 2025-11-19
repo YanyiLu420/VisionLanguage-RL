@@ -1,0 +1,23 @@
+# Python bytecode / cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# pytest cache
+.pytest_cache/
+
+# Checkpoints and large binaries
+*.pt
+checkpoints_archive/
+real_robot/ppo_clip_frozen.pt
+
+# Logs & curves
+logs_*.csv
+training_log.csv
+reward_curve*.png
+
+# System / Editor
+.DS_Store
+.vscode/
+.idea/

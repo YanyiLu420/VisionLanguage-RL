@@ -1,0 +1,40 @@
+# ===== Pick commands =====
+pick the object
+pick up the cube
+grab the block
+close the gripper to grasp the object
+reach the object and pick it up
+prepare to grasp the target
+move closer and pick the item
+
+# ===== Move commands =====
+move forward
+move backward
+move left
+move right
+move up
+move down
+move above the object
+move to the target location
+move toward the goal
+
+# ===== Place commands =====
+place the object on the target
+move to the basket and release
+put the object down
+place it on the surface
+move to the drop zone
+
+# ===== Gripper commands =====
+open the gripper
+close the gripper
+tighten the grip
+release the object
+loosen the gripper
+
+# ===== High-level =====
+approach the object
+align with the target
+center the end-effector
+get ready to grasp
+move smoothly to the goal

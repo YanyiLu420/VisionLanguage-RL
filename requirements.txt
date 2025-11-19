@@ -1,0 +1,14 @@
+torch>=2.0
+torchvision
+torchaudio
+pybullet==3.2.6
+numpy
+matplotlib
+tqdm
+gym
+sentence-transformers==2.2.2
+#git+https://github.com/openai/CLIP.git
+opencv-python==4.8.0.76
+imageio
+open_clip_torch
+pillow
